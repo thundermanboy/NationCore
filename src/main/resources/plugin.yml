@@ -1,0 +1,55 @@
+name: NationCore
+version: 0.3.5
+main: com.nationcore.NationCore
+api-version: '1.21'
+author: OpenAI
+commands:
+  nationcore:
+    description: NationCore administrative tools
+    usage: /nationcore status | save | reload | money | treasury | upkeep
+  nation:
+    description: Nation management and treasury commands
+    usage: /nation create <name> | invite <player> | join <name> | deposit <amount> | balance | officer add/remove/list | members | info | claims | kick | transfer | disband
+  ally:
+    description: Nation alliance requests and management
+    usage: /ally <nation> | accept/deny/remove <nation> | list
+  lands:
+    description: Claim management
+    usage: /lands edit | unclaim | map | info | settings | admin add/remove/list | transfer <player>
+  trust:
+    description: Trust a player in your current claim
+    usage: /trust <player>
+  untrust:
+    description: Remove a trusted player from your current claim
+    usage: /untrust <player>
+  trustlist:
+    description: Show trusted players in current claim
+  protect:
+    description: Protect a chest for trusted claim members
+    usage: /protect chest | list
+  unprotect:
+    description: Remove chest protection
+    usage: /unprotect chest
+  deposit:
+    description: Deposit wallet money into personal bank
+    usage: /deposit <amount>
+  withdraw:
+    description: Withdraw personal bank money
+    usage: /withdraw <amount>
+  balance:
+    description: View wallet and bank balances
+  bank:
+    description: View personal bank balance
+  collect:
+    description: Collect nearby money drops
+  job:
+    description: Nation jobs and objectives
+    usage: /job assign <player> <job> | task <player> <target> <amount> [reward] | progress
+  bounty:
+    description: Nation assassin bounty contracts
+    usage: /bounty set <player> <amount> | list | cancel <player>
+
+permissions:
+  nationcore.admin:
+    description: Access NationCore administrative commands
+    default: op

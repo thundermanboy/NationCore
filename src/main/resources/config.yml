@@ -1,0 +1,24 @@
+claim:
+  claim-bell-first-join: true
+  expansion-requires-adjacent: true
+  block-break-place-protection: true
+  disable-block-damaging-explosions: true
+  disable-fire-spread: true
+  protect-piston-grief: true
+  collect-radius: 5.0
+  money-drop-expire-seconds: 600
+  claim-bell-name: '&6Claim Bell'
+economy:
+  death-wallet-loss-percent: 75
+  initial-wallet: 0
+  initial-bank: 0
+  upkeep-tier-1: 100.0
+  upkeep-tier-2: 250.0
+  upkeep-tier-3: 500.0
+  upkeep-tier-4: 750.0
+  upkeep-tier-5: 1000.0
+  upkeep-period-days: 7
+  next-upkeep-time: 0
+  default-job-reward: 25.0
+  minimum-job-reward: 20.0
+  maximum-job-reward: 500.0
